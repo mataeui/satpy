@@ -382,7 +382,7 @@ def test_read_via_netcdf4_skips_unreadable_attributes(monkeypatch, caplog):
             """Close the fake dataset."""
 
     monkeypatch.setattr(
-        "satpy.readers.uvns.netCDF4.Dataset",
+        "satpy.readers._uvns_io.netCDF4.Dataset",
         _FakeDataset,
     )
 
